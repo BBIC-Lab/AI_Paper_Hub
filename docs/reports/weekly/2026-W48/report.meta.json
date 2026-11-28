@@ -1,0 +1,189 @@
+{
+  "period": "weekly",
+  "key": "2026-W48",
+  "label": "周报 · 2026-11-23 ~ 2026-11-29",
+  "start_date": "2026-11-23",
+  "end_date": "2026-11-29",
+  "input_mode": "artifacts",
+  "input_hash": "9ab7d3495b7da89f3f41ebb59b4a5a324909a7e2ed49e1999e098e1430cfd221",
+  "generated_at": "2026-11-28T13:05:07+08:00",
+  "metrics": {
+    "coverage": {
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-29",
+      "artifact_files": 0,
+      "raw_records": 0,
+      "unique_papers": 0,
+      "duplicates_removed": 0,
+      "source_buckets": 0
+    },
+    "avg_score": 0,
+    "topics": [],
+    "sources": [],
+    "sections": [],
+    "score_distribution": [],
+    "timeline": [
+      {
+        "date": "2026-11-23",
+        "count": 0
+      },
+      {
+        "date": "2026-11-24",
+        "count": 0
+      },
+      {
+        "date": "2026-11-25",
+        "count": 0
+      },
+      {
+        "date": "2026-11-26",
+        "count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
+      }
+    ],
+    "topic_timeline": [],
+    "weekly_v2": {
+      "related_topics": [],
+      "focus_topics": [],
+      "context_topics": [],
+      "weekday_topic_timeline": [],
+      "word_cloud": [],
+      "radar": [
+        {
+          "label": "智能体/推理",
+          "key": "agent_reasoning",
+          "count": 0,
+          "score": 0.0
+        },
+        {
+          "label": "数据/评测",
+          "key": "data_eval",
+          "count": 0,
+          "score": 0.0
+        },
+        {
+          "label": "系统/效率",
+          "key": "systems_efficiency",
+          "count": 0,
+          "score": 0.0
+        },
+        {
+          "label": "科学/机器人",
+          "key": "science_robotics",
+          "count": 0,
+          "score": 0.0
+        },
+        {
+          "label": "安全/HCI",
+          "key": "safety_hci",
+          "count": 0,
+          "score": 0.0
+        }
+      ],
+      "cooccurrence": [],
+      "topic_breadth": 0,
+      "topic_limits": {
+        "related_topics": 10,
+        "topic_timeline": 10,
+        "cooccurrence_topics": 10,
+        "cooccurrence_pairs": 10
+      }
+    },
+    "monthly_v1": {}
+  },
+  "interpretation": {
+    "summary_evidence_ids": [],
+    "highlights": [
+      "本周唯一论文数：0",
+      "平均评分：0",
+      "主题数：0"
+    ],
+    "rising_topics": [],
+    "reading_route": [],
+    "caveats": [],
+    "weekly_summary": "本周报告覆盖 2026-11-23 至 2026-11-29，未采集到任何论文证据。具体而言，artifact files、raw records、unique papers、duplicates removed、source buckets 等核心计数均为 0；avg_score 为 0；topics、sources、sections、timeline 均无内容；weekly_v2 的雷达计数、主题时间线和词云亦为空。由于缺乏主题、词频、共现关系和代表论文，无法生成 high-level 小结。建议排查数据采集管道、源配置与发布周期，并在恢复采集后重新运行周报生成。",
+    "weekly_summary_source": "llm",
+    "weekly_summary_model": "deepseek-v4-pro",
+    "weekly_summary_note": "本周小结由 deepseek-v4-pro 生成。",
+    "monthly_summary": "本月未获得有效论文证据，无法进行主题环比、周际演化、词频云、主题共现或代表论文分析，本月小结缺失。",
+    "monthly_summary_source": "",
+    "monthly_summary_model": "",
+    "monthly_summary_note": "",
+    "watchlist": []
+  },
+  "charts": {
+    "topics": true,
+    "sources": true,
+    "score_distribution": true,
+    "timeline": true,
+    "topic_timeline": true
+  },
+  "representative_papers": 10,
+  "evidence_index": [],
+  "monthly_v1": {},
+  "related_topics": [],
+  "focus_topics": [],
+  "context_topics": [],
+  "weekday_topic_timeline": [],
+  "word_cloud": [],
+  "radar": [
+    {
+      "label": "智能体/推理",
+      "key": "agent_reasoning",
+      "count": 0,
+      "score": 0.0
+    },
+    {
+      "label": "数据/评测",
+      "key": "data_eval",
+      "count": 0,
+      "score": 0.0
+    },
+    {
+      "label": "系统/效率",
+      "key": "systems_efficiency",
+      "count": 0,
+      "score": 0.0
+    },
+    {
+      "label": "科学/机器人",
+      "key": "science_robotics",
+      "count": 0,
+      "score": 0.0
+    },
+    {
+      "label": "安全/HCI",
+      "key": "safety_hci",
+      "count": 0,
+      "score": 0.0
+    }
+  ],
+  "cooccurrence": [],
+  "topic_limits": {
+    "related_topics": 10,
+    "topic_timeline": 10,
+    "cooccurrence_topics": 10,
+    "cooccurrence_pairs": 10
+  },
+  "weekly_summary": "本周报告覆盖 2026-11-23 至 2026-11-29，未采集到任何论文证据。具体而言，artifact files、raw records、unique papers、duplicates removed、source buckets 等核心计数均为 0；avg_score 为 0；topics、sources、sections、timeline 均无内容；weekly_v2 的雷达计数、主题时间线和词云亦为空。由于缺乏主题、词频、共现关系和代表论文，无法生成 high-level 小结。建议排查数据采集管道、源配置与发布周期，并在恢复采集后重新运行周报生成。",
+  "weekly_summary_source": "llm",
+  "weekly_summary_model": "deepseek-v4-pro",
+  "weekly_summary_note": "本周小结由 deepseek-v4-pro 生成。",
+  "monthly_summary": "本月未获得有效论文证据，无法进行主题环比、周际演化、词频云、主题共现或代表论文分析，本月小结缺失。",
+  "monthly_summary_source": "",
+  "monthly_summary_model": "",
+  "monthly_summary_note": "模板小结，非 LLM 生成；仅基于月报统计与代表论文证据。",
+  "artifacts": [],
+  "papers": []
+}
